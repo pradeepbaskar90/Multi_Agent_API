@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/python -c \"from langchain_community import chains; print\\(dir\\(chains\\)\\)\")",
+      "Bash(venv/Scripts/python -c \"import langchain_community.chains as c; print\\([x for x in dir\\(c\\) if not x.startswith\\('_'\\)]\\)\")",
+      "Bash(venv/Scripts/python -c \"from agents import check_api_keys; print\\('API Keys Status:'\\); [print\\(f'  {k}: {v}'\\) for k,v in check_api_keys\\(\\).items\\(\\)]\")"
+    ]
+  }
+}

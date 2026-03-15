@@ -1,0 +1,17 @@
+# Streamlit dependencies
+streamlit>=1.28.0
+streamlit-extras>=0.3.0
+
+# LangChain and HuggingFace integration
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-huggingface>=0.0.1
+
+# HTTP requests
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# RSS feed parsing for news
+feedparser>=6.0.0
